@@ -8,3 +8,12 @@ This is a work-in-progress project that I've been working on in my spare time. I
 Cursor + Click: Place towers;
 
 Spacebar: Spawn menacing orbs;
+
+## Planned features:
+Shot spreader tower: shoots bullets in a circle around itself, small range, but higher damage when enemies are close;
+
+Levels and rounds: sprites for maps with custom paths for the orbs to follow, with increasingly harder rounds;
+
+Cash and cost system: you get cash for destroying orbs and surviving rounds, and it costs cash to place or upgrade towers;
+
+Tower upgrades: use cash to upgrade your towers and make them attack faster, give them new abilities, and more;
