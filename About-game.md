@@ -6,4 +6,5 @@ This is a work-in-progress project that I've been working on in my spare time. I
 
 ## Controls:
 Cursor + Click: Place towers;
+
 Spacebar: Spawn menacing orbs;
